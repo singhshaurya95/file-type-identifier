@@ -7,3 +7,5 @@ __pycache__
 venv/
 .env.local
 .DS_Store
+github_token.txt
+
