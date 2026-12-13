@@ -39,6 +39,24 @@
 
 #
 
+## 🏗 How It Works (Architecture)
+
+```mermaid
+flowchart TD
+    A[User enters file path] --> B[Read first 16 bytes in binary]
+    B --> C[Compare against magic byte signatures]
+    C --> D{Match found?}
+    D -- Yes --> E[Compare declared extension vs detected]
+    D -- No --> F[Status: UNKNOWN]
+    E -- Match --> G[Status: MATCH - Clean]
+    E -- Mismatch --> H[Status: MISMATCH - POSSIBLE SPOOFING!]
+```
+
+**Supported file types:** JPEG, PNG, PDF, ZIP/DOCX/APK, GIF, ELF, PE (Windows .exe), GZIP, MP3, SQLite, TIFF
+
+---
+
+
 ## Usage
 Run the interactive scanner:
 ```bash
