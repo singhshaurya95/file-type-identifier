@@ -1,6 +1,15 @@
-# File Type Identifier
+<div>
+<div align="center">
+<h1><b>File Type Identifier</b></h1>
+  <img src="docs/download.png" alt="File Type Identifier Banner">
 
-A beginner-friendly cybersecurity tool to detect file type spoofing using magic bytes.
+
+<h3>A beginner-friendly cybersecurity tool to detect file type spoofing using magic bytes.</h3>
+
+</div align="center">
+</div>
+
+#
 
 ## Features
 - Detects true file type from magic bytes
@@ -19,6 +28,16 @@ A beginner-friendly cybersecurity tool to detect file type spoofing using magic 
    ```bash
    pip install -r requirements.txt
    ```
+#
+
+<div>
+<div align="center">
+<h2>Demo: screenshot</h2>
+  <img src="docs/demo_ss.png" width="800" alt="Live demo of spoofing detection">
+</div align="center">
+</div>
+
+#
 
 ## Usage
 Run the interactive scanner:
